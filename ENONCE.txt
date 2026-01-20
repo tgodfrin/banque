@@ -1,0 +1,30 @@
+Enoncé :
+
+Une banque régionale propose à ses clients 3 types de produits
+
+1 - Compte courant (CC) : Le client peut retirer/déposer de l’argent et consulter le solde de son compte. Si le compte est à découvert (au delà d’un seuil propre au compte) → Le compte est bloqué automatiquement.
+
+2 - Compte épargne (CE) : Le client peut déposer ou retirer de l’argent et consulter son compte mais aucun découvert n’est autorisé. Ce compte a un taux de rémunération.
+
+3 - Plan Epargne Logement (PEL) : Le client peut uniquement déposer et consulter son compte. Le dépôt peut être automatique par virement mensuel du compte courant (CC) vers le PEL (à une date fixe). Le client peut fermer le plan, dans ce cas l’argent est reversé vers le compte courant (CC).
+
+TOUT COMPTE A UNE DATE D’OUVERTURE
+UN CLIENT IDENTIFIE PAR UN NUMERO, NOM, PRENOM ET ADRESSE. ON CONNAIT LA LISTE DE SES COMPTES : IL Y A AU MAXIMUM 1 COMPTE PAR CATEGORIE.
+LA BANQUE A UNE DIZAINE DE SALARIES (NOM, PRENOM, ADRESSE) DONT UN DIRECTEUR QUI PEUT AJOUTER OU SUPPRIMER UN SALARIE.
+CHAQUE SALARIE PEUT ACCEDER AUX COMPTES DE TOUS LES CLIENTS PAR LE BIAIS D’UN MOT DE PASSE PERSONNEL.
+
+TRAVAIL A FAIRE
+
+1 - ENCODER UN PROGRAMME EN RESPECTANT LES PRINCIPES DE LA POO
+
+2 - PROPOSER UNE SIMULATION (EXECUTER)
+
+A - RETIRER/AJOUTER DE L’ARGENT SUR UN COMPTE
+
+B - MODIFICATION DU SOLDE → DYNAMIQUE
+
+C - INTERDIRE LE RETRAIT SI :
+
+	a: COMPTE NON AUTORISE (PEL)
+
+	b: DECOUVERT A 0 (CE) OU EST ATTEINT (CC)

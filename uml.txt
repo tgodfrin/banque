@@ -1,0 +1,35 @@
+Comment lire le diagramme UML :
+
+Banque agrège (o--) des Client et des Employe
+→ une banque possède 0..* clients et 0..* employés, chaque client et employé dépend d’une seule banque (1).
+
+Client est en composition (*--) avec :
+
+0..1 CompteCourant
+
+0..1 CompteEpargne
+
+0..1 PEL
+→ un compte n’existe pas sans son client, et il y a au maximum un compte par catégorie.
+
+Compte est une classe abstraite
+→ elle factorise l’état et les comportements communs à tous les comptes.
+
+CompteCourant, CompteEpargne et PEL héritent de Compte
+→ relation de généralisation (héritage).
+
+Les sous-classes de Compte redéfinissent le comportement de retirer()
+→ polymorphisme selon le type de compte.
+
+PEL spécialise le comportement :
+
+retrait interdit,
+
+fermeture possible avec reversement vers CompteCourant
+→ dépendance fonctionnelle vers CompteCourant.
+
+Employe est associé à Banque
+→ tout employé peut accéder aux comptes de tous les clients (relation d’usage).
+
+Directeur hérite de Employe
+→ relation “est un”, avec des responsabilités supplémentaires (gestion des employés).
